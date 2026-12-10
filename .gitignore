@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 数据库与本地配置
+*.db
+*.db-journal
+*.sqlite3
+.env
+
+# Node
+node_modules/
+*.tsbuildinfo
+
+# 构建产物
+frontend/dist/
+
+# 浏览器验证截图
+e2e/shots/
+
+# 工具缓存
+.workbuddy-ai/
+
+# 系统
+.DS_Store
+Thumbs.db
